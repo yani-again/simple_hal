@@ -256,7 +256,7 @@ void simple_rtc_getTime(simple_rtc_currentTime* currentTime)
 
 /* gpio */
 static inline __attribute__((always_inline))
-void simple_gpio_setMode(uint32_t* reg, uint8_t pin, uint8_t mode)
+void simple_gpio_setMode(volatile uint32_t* reg, uint8_t pin, uint8_t mode)
 {
     uint32_t tmp = *reg;
     tmp = (tmp & ~SIMPLE_GPIO_MODER_PUPDR_OSPEEDR_Msk(pin)) | (1U << SIMPLE_GPIO_MODER_PUPDR_OSPEEDR_Pos(pin));
