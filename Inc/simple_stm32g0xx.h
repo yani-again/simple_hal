@@ -118,17 +118,17 @@ typedef struct
 
 typedef struct
 {
-    uint32_t MODER;
-    uint32_t OTYPER;
-    uint32_t OSPEEDR;
-    uint32_t PUPDR;
-    uint32_t IDR;
-    uint32_t ODR;
-    uint32_t BSRR;
-    uint32_t LCKR;
-    uint32_t AFRL;
-    uint32_t AFRH;
-    uint32_t BRR;
+    volatile uint32_t MODER;
+    volatile uint32_t OTYPER;
+    volatile uint32_t OSPEEDR;
+    volatile uint32_t PUPDR;
+    volatile uint32_t IDR;
+    volatile uint32_t ODR;
+    volatile uint32_t BSRR;
+    volatile uint32_t LCKR;
+    volatile uint32_t AFRL;
+    volatile uint32_t AFRH;
+    volatile uint32_t BRR;
 } simple_gpio_typeDef;
 
 
