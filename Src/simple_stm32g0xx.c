@@ -263,7 +263,7 @@ void simple_gpio_setMode(uint32_t* reg, uint8_t pin, uint8_t mode)
     *reg = tmp;
 }
 
-simple_returnStatus simple_gpio_configure(simple_gpio_typeDef* gpiox, simple_gpio_config_t* config)
+simple_returnStatus simple_gpio_configure(volatile simple_gpio_typeDef* gpiox, simple_gpio_config_t* config)
 {
     assert(config->pin <= 15);
 
